@@ -2782,7 +2782,7 @@ export const catalogItems: CatalogItem[] = [
     "category": "Outfits",
     "categorySlug": "outfits",
     "mediaType": "video",
-    "mediaUrl": "/catalog/ab_collections_video_4.mp4",
+    "mediaUrl": "/catalog/ab_collection_4.mp4",
     "description": "Live showroom motion reel capturing the latest menswear styles and fabric drape at AB Collections Kavoor.",
     "badge": "Motion Reel",
     "fit": "Regular Fit",
