@@ -32,6 +32,7 @@ export default function LookbookPage() {
             src="/images/store/store_interior.jpg"
             alt="AB Collections Kavoor Campaign"
             fill
+            sizes="(max-width: 1280px) 100vw, 1280px"
             className="object-cover opacity-60 group-hover:scale-105 transition-transform duration-700"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
