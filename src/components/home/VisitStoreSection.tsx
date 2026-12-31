@@ -136,6 +136,7 @@ export const VisitStoreSection: React.FC = () => {
                   src="/images/store/store_interior.jpg"
                   alt="AB Collections Kavoor"
                   fill
+                  sizes="48px"
                   className="object-cover"
                 />
               </div>
