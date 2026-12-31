@@ -167,6 +167,7 @@ export default function HomePage() {
                   <CatalogCard
                     item={item}
                     onQuickView={handleOpenModal}
+                    eager={idx < 4}
                   />
                 </RevealOnScroll>
               ))}

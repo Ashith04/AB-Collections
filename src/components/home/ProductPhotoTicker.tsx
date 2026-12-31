@@ -94,7 +94,7 @@ export const ProductPhotoTicker: React.FC<ProductPhotoTickerProps> = ({ onQuickV
                   fill
                   sizes="(max-width: 640px) 192px, 224px"
                   className="object-cover group-hover/card:scale-108 transition-transform duration-700 ease-out"
-                  loading="lazy"
+                  loading={idx < 6 ? "eager" : "lazy"}
                 />
 
                 {/* Category Pill */}

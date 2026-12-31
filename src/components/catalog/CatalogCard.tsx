@@ -11,9 +11,10 @@ import { catalogItemToProduct } from "@/utils/catalogAdapter";
 interface CatalogCardProps {
   item: CatalogItem;
   onQuickView: (item: CatalogItem) => void;
+  eager?: boolean;
 }
 
-export const CatalogCard: React.FC<CatalogCardProps> = ({ item, onQuickView }) => {
+export const CatalogCard: React.FC<CatalogCardProps> = ({ item, onQuickView, eager = false }) => {
   const { toggleWishlist, isInWishlist } = useWishlist();
   const [isPlaying, setIsPlaying] = useState(false);
   const [inquiryOpen, setInquiryOpen] = useState(false);
@@ -91,7 +92,7 @@ export const CatalogCard: React.FC<CatalogCardProps> = ({ item, onQuickView }) =
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                loading="lazy"
+                loading={eager ? "eager" : "lazy"}
               />
             </div>
           )}
