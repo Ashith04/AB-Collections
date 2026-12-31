@@ -246,8 +246,8 @@ function ShopContent() {
       {filteredItems.length > 0 ? (
         <>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-7">
-            {displayedItems.map((item) => (
-              <CatalogCard key={item.id} item={item} onQuickView={handleOpenModal} />
+            {displayedItems.map((item, idx) => (
+              <CatalogCard key={item.id} item={item} onQuickView={handleOpenModal} eager={idx < 8} />
             ))}
           </div>
 
