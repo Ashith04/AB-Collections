@@ -113,9 +113,9 @@ export function BrandPreloader() {
             <span className="absolute bottom-2 left-2.5 w-1.5 h-1.5 rounded-full bg-white/30" />
             <span className="absolute bottom-2 right-2.5 w-1.5 h-1.5 rounded-full bg-white/30" />
 
-            {/* AB Letters */}
-            <h1 className="text-5xl sm:text-8xl md:text-9xl font-black tracking-tighter text-white leading-none">
-              AB
+            {/* ab Letters */}
+            <h1 className="text-5xl sm:text-8xl md:text-9xl font-black tracking-tighter text-white leading-none lowercase">
+              ab
             </h1>
           </div>
         </div>
